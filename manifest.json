@@ -1,0 +1,10 @@
+{
+	"id": "split-link-modifier",
+	"name": "Split Link Modifier",
+	"version": "1.2.0",
+	"minAppVersion": "0.15.0",
+	"description": "Open links in split pane by holding a modifier key (like ARC browser)",
+	"author": "Edward Luo",
+	"authorUrl": "https://github.com/edwluo",
+	"isDesktopOnly": false
+}
